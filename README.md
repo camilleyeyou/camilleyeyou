@@ -5,7 +5,7 @@ I build AI agents that do real work, and the full stack around them.
 Based in Buea, Cameroon, working with US teams. English and French.
 Open to full-time remote roles and freelance projects.
 
-**Portfolio: [camilleyeyou.github.io](https://camilleyeyou.github.io)**
+**Portfolio: [camilleyeyou.vercel.app](https://camilleyeyou.vercel.app)**
 
 ## Projects
 
@@ -28,4 +28,4 @@ Open to full-time remote roles and freelance projects.
 
 ## Contact
 
-The quickest way to reach me is through the [portfolio](https://camilleyeyou.github.io).
+The quickest way to reach me is through the [portfolio](https://camilleyeyou.vercel.app).
